@@ -1,0 +1,32 @@
+# Main Title
+## Sub Title
+### Small Title
+
+This is normal text.<br>
+This is **bold text**<br>
+This is *italic text*.<br>
+This is ~~strikethrough text~~ example.<br>
+
+## Image Test
+
+![cat](https://bit.ly/fcc-running-cats)
+
+## Link Test
+
+Visit [DIU](https://daffodilvarsity.edu.bd/)
+
+### Todo List
+- [x] Completed
+- [ ] Pending
+- [x] Completed
+- [ ] Pending
+- [ ] Pending
+
+### List
+- Item A
+- Item B
+
+### Nested List
+- Item 1
+  - Item 1.1
+  - Item 1.2
